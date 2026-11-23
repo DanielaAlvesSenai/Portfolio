@@ -1,39 +1,41 @@
+const formCadastro = document.querySelector('form');
 
-import { banco } from "./supabase.js";
+formCadastro.addEventListener('submit', async function (event) {
+    event.preventDefault();
 
-async function cadastrarUsuario() {
-    const nome = document.getElementById("nome").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const senha = document.getElementById("senha").value;
+    const nome = document.querySelector('input[type="text"]').value.trim();
+    const emailInput = document.querySelector('input[type="email"]');
+    const email = emailInput ? emailInput.value.trim() : '';
+    const senha = document.querySelector('input[type="password"]').value;
+    const btnSubmit = formCadastro.querySelector('button[type="submit"], button');
 
-    if (!nome || !email || !senha) {
-        alert("Preencha todos os campos.");
+    if (!nome || !senha) {
+        alert('Por favor, preencha todos os campos obrigatórios.');
         return;
     }
 
-    if (senha.length < 6) {
-        alert("A senha precisa ter pelo menos 6 caracteres.");
-        return;
+    const textoOriginal = btnSubmit ? btnSubmit.textContent : '';
+    if (btnSubmit) {
+        btnSubmit.disabled = true;
+        btnSubmit.textContent = 'Cadastrando...';
     }
 
-    const { data, error } = await banco.auth.signUp({
+    await new Promise((resolve) => setTimeout(resolve, 800));
+
+    const novoUsuario = {
+        id: Date.now(),
+        nome: nome,
         email: email,
-        password: senha,
-        options: {
-            data: {
-                nome: nome
-            }
-        }
-    });
+        senha: senha,
+        criadoEm: new Date().toISOString()
+    };
 
-    if (error) {
-        alert("Erro no cadastro: " + error.message);
-        return;
-    }
+    const usuarios = JSON.parse(localStorage.getItem('app_users') || '[]');
+    usuarios.push(novoUsuario);
 
-    alert("Cadastro realizado! Verifique seu e-mail se for solicitada uma confirmação.");
+    localStorage.setItem('app_users', JSON.stringify(usuarios));
+    localStorage.setItem('usuario_logado', JSON.stringify(novoUsuario));
 
-    window.location.href = "./index.html";
-}
-
-window.cadastrarUsuario = cadastrarUsuario;
+    alert('Cadastro realizado com sucesso!');
+    window.location.href = 'index.html';
+});
