@@ -44,13 +44,10 @@
 
             </div>
 
-            <!-- CARROSSEL DE CIMA (Cards 1 e 2) -->
-            <div class="carrossel">
+            <!-- CARDS UM ABAIXO DO OUTRO, SEM SETAS -->
+            <div class="carrossel" style="height: auto; display: flex; flex-direction: column; gap: 24px;">
 
-                <input type="radio" name="card" id="card1" checked>
-                <input type="radio" name="card" id="card2">
-
-                <section class="section1">
+                <section class="section1" style="display: block; height: auto; padding-bottom: 30px; overflow-y: visible;">
 
                     <h3>Sobre mim</h3>
 
@@ -76,11 +73,9 @@
                         T.I. ou administração.
                     </p>
 
-                    <label for="card2" class="seta direita">❯</label>
-
                 </section>
 
-                <section class="section2">
+                <section class="section2" style="display: block; height: auto; padding-bottom: 30px; overflow-y: visible;">
 
                     <h3>Sonhos para o futuro</h3>
 
@@ -111,8 +106,39 @@
                         Facebook: @danii_1453
                     </p>
 
-                    <!-- Seta para a direita removida para não ir para o card 3 aqui em cima -->
-                    <label for="card1" class="seta esquerda">❮</label>
+                </section>
+
+                <section class="section3" style="display: block; height: auto; padding-bottom: 30px; overflow-y: visible;">
+
+                    <h3>Considerações finais</h3>
+
+                    <p>
+                        Em suma, gostaria de enfatizar que essas atividades foram bastante
+                        importantes tanto para meu desenvolvimento pessoal, como também
+                        para o desenvolvimento profissional, até porque o pensamento de
+                        elaborar respostas para justificar as atividades presentes no
+                        portfólio são um introdutório para perguntas que são feitas para
+                        estágios e alguns programas de estudos, como o Pibid
+                        (Programa Institucional de Bolsas de Iniciação à Docência).
+                    </p>
+
+                    <p>
+                        Como adolescente, o desenvolvimento pessoal e acadêmico é de suma
+                        importância, e sinto que isso fez com que o meu horizonte e
+                        repertório de ideias fossem ampliados.
+                    </p>
+
+                </section>
+
+                <section class="section4" style="display: block; height: auto; padding-bottom: 30px; overflow-y: visible;">
+
+                    <h3>Referências</h3>
+
+                    <p>
+                        https://www.todamateria.com.br/
+                    </p>
+                    <p>https://brasilescola.uol.com.br/</p>
+                    <p>https://www.cnnbrasil.com.br/</p>
 
                 </section>
 
@@ -134,77 +160,35 @@
 
     <footer>
 
-        <a href="https://www.facebook.com/?locale=pt_BR"
-           target="_blank"
-           rel="noopener noreferrer">
+        <!-- LINKS ABAIXO DO CARD 4 -->
+        <div class="redes-sociais" style="width: 100%; display: flex; justify-content: center; align-items: flex-start; flex-wrap: wrap; gap: 40px;">
 
-            <img src="./img/facebuco.png" alt="Facebook">
-            <p>Facebook</p>
+            <a href="https://www.facebook.com/?locale=pt_BR"
+               target="_blank"
+               rel="noopener noreferrer">
 
-        </a>
+                <img src="./img/facebuco.png" alt="Facebook">
+                <p>Facebook</p>
 
-        <a href="https://www.tiktok.com/pt-BR/"
-           target="_blank"
-           rel="noopener noreferrer">
+            </a>
 
-            <img src="./img/tiktuko.jpg" alt="TikTok">
-            <p>Tiktok</p>
+            <a href="https://www.tiktok.com/pt-BR/"
+               target="_blank"
+               rel="noopener noreferrer">
 
-        </a>
+                <img src="./img/tiktuko.jpg" alt="TikTok">
+                <p>Tiktok</p>
 
-        <a href="https://www.instagram.com/"
-           target="_blank"
-           rel="noopener noreferrer">
+            </a>
 
-            <img src="./img/instabuco.jpg" alt="Instagram">
-            <p>Instagram</p>
+            <a href="https://www.instagram.com/"
+               target="_blank"
+               rel="noopener noreferrer">
 
-        </a>
+                <img src="./img/instabuco.jpg" alt="Instagram">
+                <p>Instagram</p>
 
-        <!-- CARROSSEL DE BAIXO (Cards 3 e 4) -->
-        <div class="carrossel">
-
-            <input type="radio" name="card_baixo" id="card3" checked>
-            <input type="radio" name="card_baixo" id="card4">
-
-            <section class="section3">
-
-                <h3>Considerações finais</h3>
-
-                <p>
-                    Em suma, gostaria de enfatizar que essas atividades foram bastante
-                    importantes tanto para meu desenvolvimento pessoal, como também
-                    para o desenvolvimento profissional, até porque o pensamento de
-                    elaborar respostas para justificar as atividades presentes no
-                    portfólio são um introdutório para perguntas que são feitas para
-                    estágios e alguns programas de estudos, como o Pibid
-                    (Programa Institucional de Bolsas de Iniciação à Docência).
-                </p>
-
-                <p>
-                    Como adolescente, o desenvolvimento pessoal e acadêmico é de suma
-                    importância, e sinto que isso fez com que o meu horizonte e
-                    repertório de ideias fossem ampliados.
-                </p>
-
-                <!-- Seta para a esquerda removida para não voltar para o card 2 aqui embaixo -->
-                <label for="card4" class="seta direita">❯</label>
-
-            </section>
-
-            <section class="section4">
-
-                <h3>Referências</h3>
-
-                <p>
-                    https://www.todamateria.com.br/
-                </p>
-                <p>https://brasilescola.uol.com.br/</p>
-                <p>https://www.cnnbrasil.com.br/</p>
-
-                <label for="card3" class="seta esquerda">❮</label>
-
-            </section>
+            </a>
 
         </div>
 
