@@ -44,10 +44,12 @@
 
             </div>
 
-            <!-- CARDS UM ABAIXO DO OUTRO, SEM SETAS -->
-            <div class="carrossel" style="height: auto; display: flex; flex-direction: column; gap: 24px;">
+            <div class="carrossel">
 
-                <section class="section1" style="display: block; height: auto; padding-bottom: 30px; overflow-y: visible;">
+                <input type="radio" name="card" id="card1" checked>
+                <input type="radio" name="card" id="card2">
+
+                <section class="section1">
 
                     <h3>Sobre mim</h3>
 
@@ -73,9 +75,11 @@
                         T.I. ou administração.
                     </p>
 
+                    <label for="card2" class="seta direita">❯</label>
+
                 </section>
 
-                <section class="section2" style="display: block; height: auto; padding-bottom: 30px; overflow-y: visible;">
+                <section class="section2">
 
                     <h3>Sonhos para o futuro</h3>
 
@@ -106,9 +110,11 @@
                         Facebook: @danii_1453
                     </p>
 
+                    <label for="card1" class="seta esquerda">❮</label>
+
                 </section>
 
-                <section class="section3" style="display: block; height: auto; padding-bottom: 30px; overflow-y: visible;">
+                <section class="section3">
 
                     <h3>Considerações finais</h3>
 
@@ -130,7 +136,7 @@
 
                 </section>
 
-                <section class="section4" style="display: block; height: auto; padding-bottom: 30px; overflow-y: visible;">
+                <section class="section4">
 
                     <h3>Referências</h3>
 
@@ -160,37 +166,32 @@
 
     <footer>
 
-        <!-- LINKS ABAIXO DO CARD 4 -->
-        <div class="redes-sociais" style="width: 100%; display: flex; justify-content: center; align-items: flex-start; flex-wrap: wrap; gap: 40px;">
+        <a href="https://www.facebook.com/?locale=pt_BR"
+           target="_blank"
+           rel="noopener noreferrer">
 
-            <a href="https://www.facebook.com/?locale=pt_BR"
-               target="_blank"
-               rel="noopener noreferrer">
+            <img src="./img/facebuco.png" alt="Facebook">
+            <p>Facebook</p>
 
-                <img src="./img/facebuco.png" alt="Facebook">
-                <p>Facebook</p>
+        </a>
 
-            </a>
+        <a href="https://www.tiktok.com/pt-BR/"
+           target="_blank"
+           rel="noopener noreferrer">
 
-            <a href="https://www.tiktok.com/pt-BR/"
-               target="_blank"
-               rel="noopener noreferrer">
+            <img src="./img/tiktuko.jpg" alt="TikTok">
+            <p>Tiktok</p>
 
-                <img src="./img/tiktuko.jpg" alt="TikTok">
-                <p>Tiktok</p>
+        </a>
 
-            </a>
+        <a href="https://www.instagram.com/"
+           target="_blank"
+           rel="noopener noreferrer">
 
-            <a href="https://www.instagram.com/"
-               target="_blank"
-               rel="noopener noreferrer">
+            <img src="./img/instabuco.jpg" alt="Instagram">
+            <p>Instagram</p>
 
-                <img src="./img/instabuco.jpg" alt="Instagram">
-                <p>Instagram</p>
-
-            </a>
-
-        </div>
+        </a>
 
         <div class="copy">
 
