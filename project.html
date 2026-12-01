@@ -1,19 +1,138 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="proj.css">
-    <title>Teste</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Construção do Projeto de Vida</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      color: #222222;
+      padding: 30px;
+      margin: 0;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      padding: 25px;
+      border: 1px solid #cccccc;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    .cabecalho {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #222222;
+      padding-bottom: 15px;
+    }
+
+    .titulo-area h1 {
+      font-size: 1.8rem;
+      margin: 0 0 8px 0;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .titulo-area p {
+      font-size: 1.1rem;
+      margin: 0;
+    }
+
+    .logos {
+      font-weight: bold;
+      font-size: 1.2rem;
+      letter-spacing: 1px;
+      background-color: #222222;
+      color: #ffffff;
+      padding: 8px 14px;
+    }
+
+    .tabela-container {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+
+    th {
+      background-color: #dcdcdc;
+      color: #111111;
+      font-weight: bold;
+      text-transform: uppercase;
+      font-size: 1rem;
+      padding: 14px 12px;
+      border: 1px solid #333333;
+      text-align: center;
+    }
+
+    td {
+      padding: 18px 16px;
+      border: 1px solid #333333;
+      vertical-align: top;
+      text-align: justify;
+      font-size: 0.98rem;
+      line-height: 1.6;
+      background-color: #fafafa;
+    }
+
+    @media (max-width: 768px) {
+      table {
+        table-layout: auto;
+      }
+      td {
+        min-width: 260px;
+      }
+    }
+  </style>
 </head>
 <body>
-    <header>
-        <div>
-            <h1>Projeto de vida</h1>
-        </div>
-    </header>
 
-<main>
-    <img src="./img/Captura de tela 2026-03-05 165151.png"></img>
-</main>
+  <div class="container">
+    <div class="cabecalho">
+      <div class="titulo-area">
+        <h1>Construção do Projeto de Vida</h1>
+        <p><strong>Aluno:</strong> Daniela Alves da Silva</p>
+      </div>
+      <div class="logos">SESI | SENAI</div>
+    </div>
+
+    <div class="tabela-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Onde estou?</th>
+            <th>Onde quero chegar?</th>
+            <th>Como chegarei lá?</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              Meu nome é Daniela, sou aluna da 3ª série do novo Ensino Médio e do curso de Tecnologia para a Internet. Acredito que sou uma aluna esforçada,
+                porém ainda estou trabalhando na minha organização e minha personalidade, pois preciso ter uma boa oratória. 
+                Atualmente vivo o final de um ciclo da minha jornada, e tenho esperança e fé de que minha travessia no ensino médio foi cheia de várias vivências que me marcaram por toda minha vida.
+            </td>
+            <td>
+              Primeiramente, gostaria de aprofundar meus estudos com alguma formação que me seja favorável aos meus planos, 
+                mas ainda não tenho conhecimento de qual. No meu âmbito social, eu gostaria de ser mais extrovertida e sempre que suscetível a sair da minha zona de conforto, ter uma mente aberta a críticas e opiniões, e ser capaz de fazer o mesmo com organização, responsabilidade e respeito.
+            </td>
+            <td>
+              A minha jornada não foi fácil, assim como a de qualquer um nesta sala, principalmente porque este é o final de uma rotina que estávamos acostumados desde a infância, porém, eu sei que comecei bem e eventualmente terminei da mesma forma, pois tenho fé em mim mesma e principalmente no Senhor.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
 </body>
+</html>
